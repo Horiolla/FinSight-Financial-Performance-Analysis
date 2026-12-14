@@ -130,7 +130,7 @@ Key elements include:
 - Major operating expense contributors
 
 The page was designed to help management quickly assess the organisation's financial position and identify areas requiring further investigation.
-
+![Executive Business Dashboard](images/01-executive-dashboard.png)
 ### Page 2: Monthly Profit and Loss Analysis
 
 This page presents the business's financial performance through a monthly profit and loss analysis.
@@ -147,7 +147,7 @@ The report covers:
 - Profit Before Tax
 
 A monthly revenue trend is also included to support the assessment of revenue performance over time.
-
+![Monthly Profit and Loss Analysis](images/02-monthly-profit-and-loss.png)
 ### Page 3: Departmental Expense Analysis
 
 This page focuses on expenditure patterns across departments and branches.
@@ -161,7 +161,7 @@ Key analytical components include:
 - Branch operating expense ratios
 
 The analysis helps highlight how expenditure is distributed across different areas of the business.
-
+![Departmental Expense Analysis](images/03-departmental-expense-analysis.png)
 ## 10. Key Financial Observation
 
 One important result from the analysis was the reported FY2024 Profit Before Tax of approximately **-₦691.10 million**.
