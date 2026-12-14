@@ -198,8 +198,6 @@ It also demonstrates how data analysis and visualisation can support business pe
 
 The original Excel workbook and Power BI report are not included in this repository. Instead, the project documentation explains the source workbook, analytical process, data model, and dashboard development.
 
-Screenshots of the completed dashboard will be presented in this section to demonstrate the final analytical output.
-
 ---
 
 **Project:** FinSight – Financial Performance Analysis  
